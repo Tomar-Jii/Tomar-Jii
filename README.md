@@ -11,6 +11,6 @@ First-year B.Tech CSE student at **UIT-RGPV, Bhopal**. I'm currently learning Py
 - [SIH26072](https://tomar-jii.github.io/SIH26072/) — Project showcase built for Smart India Hackathon 2026
 
 ## Connect
-- LinkedIn: [linkedin.com/in/tomar-ji](https://www.linkedin.com/in/tomar-ji)
+- LinkedIn: [linkedin.com/in/tomar-ji](https://www.linkedin.com/in/tomar-jii)
 - GitHub: [github.com/Tomar-Jii](https://github.com/Tomar-Jii)
 - 
